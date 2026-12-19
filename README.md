@@ -137,34 +137,34 @@ Thank you for exploring **Awesome-Network-As-A-Service-Firewall**! 🙏 If you f
 
 ## 🔓 Open-Source GitHub Projects
 
-- **[SafeLine](https://github.com/chaitin/SafeLine)** [![GitHub stars](https://img.shields.io/github/stars/chaitin/SafeLine?style=social&color=white)](https://github.com/chaitin/SafeLine/stargazers)  
+- **[SafeLine](https://github.com/chaitin/SafeLine)** [![GitHub_Stars](https://img.shields.io/github/stars/chaitin/SafeLine?style=social&color=white)](https://github.com/chaitin/SafeLine/stargazers)  
   Self-hosted WAF and reverse proxy (Go) protecting web apps from attacks and exploits. **Best for**: teams wanting a self-hosted WAF with a reverse proxy included.
 
-- **[CrowdSec](https://github.com/crowdsecurity/crowdsec)** [![GitHub stars](https://img.shields.io/github/stars/crowdsecurity/crowdsec?style=social&color=white)](https://github.com/crowdsecurity/crowdsec/stargazers)  
+- **[CrowdSec](https://github.com/crowdsecurity/crowdsec)** [![GitHub_Stars](https://img.shields.io/github/stars/crowdsecurity/crowdsec?style=social&color=white)](https://github.com/crowdsecurity/crowdsec/stargazers)  
   Open-source, collaborative IPS/IDS and firewall bouncer ecosystem that analyzes behaviors and blocks malicious IPs across Linux firewalls, cloud edges, and reverse proxies. **Best for**: teams wanting crowd-sourced threat intelligence paired with automated firewall remediation.
 
-- **[BunkerWeb](https://github.com/bunkerity/bunkerweb)** [![GitHub stars](https://img.shields.io/github/stars/bunkerity/bunkerweb?style=social&color=white)](https://github.com/bunkerity/bunkerweb/stargazers)  
+- **[BunkerWeb](https://github.com/bunkerity/bunkerweb)** [![GitHub_Stars](https://img.shields.io/github/stars/bunkerity/bunkerweb?style=social&color=white)](https://github.com/bunkerity/bunkerweb/stargazers)  
   Open-source, cloud-native WAF based on Nginx (AGPL v3)—secure by default with HTTPS enforcement, OWASP CRS, and anti-DDoS. **Best for**: teams wanting a WAF that works out of the box without extensive manual configuration.
 
-- **[ModSecurity](https://github.com/owasp-modsecurity/ModSecurity)** [![GitHub stars](https://img.shields.io/github/stars/owasp-modsecurity/ModSecurity?style=social&color=white)](https://github.com/owasp-modsecurity/ModSecurity/stargazers)  
+- **[ModSecurity](https://github.com/owasp-modsecurity/ModSecurity)** [![GitHub_Stars](https://img.shields.io/github/stars/owasp-modsecurity/ModSecurity?style=social&color=white)](https://github.com/owasp-modsecurity/ModSecurity/stargazers)  
   **Open-source WAF engine** (Apache 2.0) supporting Apache, Nginx, and IIS with OWASP Core Rule Set (CRS) covering SQLi, XSS, LFI, RCE, HTTP Request Smuggling, and SSRF. **Best for**: organizations wanting the most deployed open-source WAF with full rule customization.
 
-- **[pfSense](https://github.com/pfsense/pfsense)** [![GitHub stars](https://img.shields.io/github/stars/pfsense/pfsense?style=social&color=white)](https://github.com/pfsense/pfsense/stargazers)  
+- **[pfSense](https://github.com/pfsense/pfsense)** [![GitHub_Stars](https://img.shields.io/github/stars/pfsense/pfsense?style=social&color=white)](https://github.com/pfsense/pfsense/stargazers)  
   **Free, open-source FreeBSD-based firewall and router distribution** managed through a web interface with packet filtering, NAT mapping, DPI, IDPS, and multi-WAN support. **Best for**: organizations wanting a full-featured, proven open-source firewall distribution with granular traffic control.
 
-- **[OPNsense](https://github.com/opnsense/core)** [![GitHub stars](https://img.shields.io/github/stars/opnsense/core?style=social&color=white)](https://github.com/opnsense/core/stargazers)  
+- **[OPNsense](https://github.com/opnsense/core)** [![GitHub_Stars](https://img.shields.io/github/stars/opnsense/core?style=social&color=white)](https://github.com/opnsense/core/stargazers)  
   **Open-source FreeBSD-based firewall** with a modern web interface, frequent releases, and plugin ecosystem (including **Zenarmor** for DPI, application control, and TLS inspection). **Best for**: teams wanting a pfSense alternative with a more active release cadence and NGFW plugin extensibility.
 
-- **[Coraza](https://github.com/corazawaf/coraza)** [![GitHub stars](https://img.shields.io/github/stars/corazawaf/coraza?style=social&color=white)](https://github.com/corazawaf/coraza/stargazers)  
+- **[Coraza](https://github.com/corazawaf/coraza)** [![GitHub_Stars](https://img.shields.io/github/stars/corazawaf/coraza?style=social&color=white)](https://github.com/corazawaf/coraza/stargazers)  
   **OWASP Go-based WAF library** (Apache 2.0) compatible with ModSecurity SecLang rules, with Caddy (`coraza-caddy`) and HAProxy (`coraza-spoa`) connectors. **Best for**: Go-centric teams wanting a ModSecurity-compatible WAF engine with faster release cadence.
 
-- **[VyOS](https://github.com/vyos/vyos-1x)** [![GitHub stars](https://img.shields.io/github/stars/vyos/vyos-1x?style=social&color=white)](https://github.com/vyos/vyos-1x/stargazers)  
+- **[VyOS](https://github.com/vyos/vyos-1x)** [![GitHub_Stars](https://img.shields.io/github/stars/vyos/vyos-1x?style=social&color=white)](https://github.com/vyos/vyos-1x/stargazers)  
   Open-source Linux-based network OS providing routing, stateful firewalling, NAT, and VPNs (WireGuard, IPsec, OpenVPN) with a unified CLI. **Best for**: network engineers building software-defined routers and edge firewalls on VMs or bare metal.
 
-- **[NethSecurity](https://github.com/NethServer/nethsecurity)** [![GitHub stars](https://img.shields.io/github/stars/NethServer/nethsecurity?style=social&color=white)](https://github.com/NethServer/nethsecurity/stargazers)  
+- **[NethSecurity](https://github.com/NethServer/nethsecurity)** [![GitHub_Stars](https://img.shields.io/github/stars/NethServer/nethsecurity?style=social&color=white)](https://github.com/NethServer/nethsecurity/stargazers)  
   Open-source network firewall for Linux and self-hosted systems—highest-placed free plan in a 36-tool comparison. **Best for**: organizations wanting a Linux-based firewall with a free plan.
 
-- **[Aegis](https://github.com/pushkar-gr/Aegis)** [![GitHub stars](https://img.shields.io/github/stars/pushkar-gr/Aegis?style=social&color=white)](https://github.com/pushkar-gr/Aegis/stargazers)  
+- **[Aegis](https://github.com/pushkar-gr/Aegis)** [![GitHub_Stars](https://img.shields.io/github/stars/pushkar-gr/Aegis?style=social&color=white)](https://github.com/pushkar-gr/Aegis/stargazers)  
   **Distributed Zero Trust firewall using eBPF/XDP**—enforces **identity-based micro-segmentation** with a "Default Drop" posture and 60-second ephemeral rule auto-revocation. **Best for**: critical infrastructure micro-segmentation (databases, SSH jump hosts, internal dashboards).
 
 - **[neuwerk](https://github.com/neuwerk/neuwerk)**  
